@@ -1,0 +1,6 @@
+.build/
+.swiftpm/
+.DS_Store
+*.xcuserdata
+MonitorBar.app/Contents/MacOS/
+MonitorBar.app/Contents/_CodeSignature/
