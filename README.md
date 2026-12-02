@@ -2,6 +2,8 @@
 
 A lightweight native macOS Control Center utility for managing external DDC/CI monitors and the built-in Apple Silicon display.
 
+![MonitorBar popover](screenshot.png)
+
 ## Features
 
 - **Control Center Popover UI**: Frosted-glass popover with per-display cards, live resolution/refresh badges, and glowing pill sliders.
